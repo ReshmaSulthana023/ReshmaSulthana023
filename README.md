@@ -1,18 +1,14 @@
 
-<!--
-  GitHub Profile README for Reshma Sulthana Pinjari
--->
+<!-- GitHub Profile README - Reshma Sulthana Pinjari -->
 
 <div align="center">
 
-<!-- Animated Typing Banner -->
 <a href="https://github.com/ReshmaSulthana023">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Reshma+Sulthana;Software+Developer;Full-Stack+%7C+DSA+%7C+AI%2FML+Enthusiast;Welcome+to+my+GitHub+Profile!" alt="Typing SVG" />
 </a>
 
 <br/>
 
-<!-- Social Badges -->
 <a href="https://www.linkedin.com/in/reshma-sulthana-b91aa0326/">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
@@ -36,9 +32,8 @@
 - 💡 Aspiring Software Engineer with a strong foundation in **Data Structures, Algorithms, OOP and Full-Stack Development**
 - 🤖 Interested in **Artificial Intelligence, Machine Learning and Generative AI**
 - 🌱 Exploring modern technologies and building practical applications using REST APIs and databases
-- 📍 Based in Hyderabad, Telangana, India
 - 🏆 **DXC Progressing Minds Scholar 2025–2026**
-- 🎯 **Goal:** To become a skilled software engineer and build innovative solutions that solve real-world problems
+- 🎯 Goal: To become a skilled software engineer and build innovative solutions that solve real-world problems
 - 🤝 Open to internships, open-source contributions, research projects and technical collaborations
 
 ---
@@ -54,7 +49,7 @@
 <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white" />
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
 
-**Frameworks & Web**
+**Frameworks & Web Technologies**
 <br/>
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
@@ -118,16 +113,23 @@
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=ReshmaSulthana023&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ReshmaSulthana023&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=ReshmaSulthana023&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" />
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ReshmaSulthana023&layout=compact&theme=tokyonight&hide_border=true" />
+
 </div>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ReshmaSulthana023&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=ReshmaSulthana023&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ReshmaSulthana023&theme=tokyo-night&hide_border=true" alt="Activity Graph" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ReshmaSulthana023&theme=tokyo-night&hide_border=true" alt="Activity Graph" />
+
 </div>
 
 ---
@@ -135,13 +137,47 @@
 ## 💻 LeetCode Stats
 
 <div align="center">
-  <img src="https://leetcard.jacoblin.cool/P_Reshma_Sulthana?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode Stats" />
-</div>
 
-🏟️ Contest Stats
+<a href="https://leetcode.com/u/P_Reshma_Sulthana/">
+<img src="https://leetcard.jacoblin.cool/P_Reshma_Sulthana?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode Statistics" />
+</a>
 
-<div align="center">
-  <img src="https://leetcard.jacoblin.cool/P_Reshma_Sulthana?ext=contest&theme=dark&font=Fira%20Code" alt="LeetCode Contest Stats" />
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Problems_Solved-332-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+<img src="https://img.shields.io/badge/Contest_Rating-1234-2E9EF7?style=for-the-badge" />
+
+<br/><br/>
+
+| Difficulty | Problems Solved |
+|:---:|:---:|
+| 🟢 Easy | 280 |
+| 🟡 Medium | 50 |
+| 🔴 Hard | 2 |
+| **Total** | **332** |
+
+<br/>
+
+| LeetCode Achievement | Stats |
+|:---|:---:|
+| 🏆 Global Rank | 454,713 |
+| 🎯 Contests Attended | 28 |
+| 🏅 Badges Earned | 3 |
+| 🔥 Recent Badge | 50 Days Badge 2026 |
+| 📊 Past Year Submissions | 233 |
+
+<br/>
+
+### 🏟️ Contest Statistics
+
+<img src="https://leetcard.jacoblin.cool/P_Reshma_Sulthana?ext=contest&theme=dark&font=Fira%20Code" alt="LeetCode Contest Stats" />
+
+<br/><br/>
+
+<a href="https://leetcode.com/u/P_Reshma_Sulthana/">
+<img src="https://img.shields.io/badge/Visit_My_LeetCode_Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+</a>
+
 </div>
 
 ---
@@ -188,27 +224,33 @@
 <div align="center">
 
 <a href="https://www.linkedin.com/in/reshma-sulthana-b91aa0326/">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
-<a href="https://mail.google.com/mail/?view=cm&fs=1&to=reshmasulthana134@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+
+<a href="mailto:reshmasulthana134@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
+
 <a href="https://leetcode.com/u/P_Reshma_Sulthana/">
-  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
 </a>
+
 <a href="https://github.com/ReshmaSulthana023">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
+
 <a href="https://drive.google.com/file/d/1mIX49Jc4hoePbgjKRz34O_iCM0JtN6gY/view?usp=sharing">
-  <img src="https://img.shields.io/badge/Resume-View_CV-red?style=for-the-badge&logo=googledrive&logoColor=white" />
+<img src="https://img.shields.io/badge/Resume-View_CV-red?style=for-the-badge&logo=googledrive&logoColor=white" />
 </a>
 
 <br/><br/>
 
-📧 reshmasulthana134@gmail.com &nbsp;|&nbsp; 📞 +91 9676753402
+📧 reshmasulthana134@gmail.com
 
 </div>
 
 <div align="center">
-  <i>⭐️ Thanks for visiting my profile — Let's Learn, Build and Grow Together!</i>
+
+<i>⭐ Thanks for visiting my profile — Let's Learn, Build and Grow Together! ⭐</i>
+
 </div>
